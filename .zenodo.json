@@ -1,0 +1,17 @@
+{
+  "title": "Matrix multiplication scheme for 5x7x25 with 617 multiplications",
+  "upload_type": "dataset",
+  "description": "Explicit rational bilinear scheme for the matrix product 5x7x25 with 617 multiplications (best listed value found: 619), a restriction of a published 5x7x26 scheme with 637 multiplications, with an exact zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "fast matrix multiplication",
+    "tensor rank",
+    "bilinear complexity"
+  ]
+}

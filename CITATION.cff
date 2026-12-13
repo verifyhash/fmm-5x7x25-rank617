@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Matrix multiplication scheme for 5x7x25 with 617 multiplications"
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+    email: "hello@verifyhash.com"
+version: "1.0.0"
+doi: "10.5281/zenodo.PENDING"
+repository-code: "https://github.com/verifyhash/fmm-5x7x25-rank617"
+license: MIT
+date-released: "2026-12-13"

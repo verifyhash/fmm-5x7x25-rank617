@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-13T10:15:30Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The best value I found in any published table for <5,7,25> is rank 619, from the Sedoglavic FMM catalogue (https://fmm.univ-lille.fr/5x7x25.html), built from a sum of smaller blocks. The parent scheme <5,7,26> at rank 637 is by Aviv Orly (https://github.com/avivorly/matmul-explicit-schemes, r18/5x7x26-r637.json, CC BY 4.0). Restricting it gives this artifact, and the README states that openly.",
+  "sources_checked": [
+    "https://fmm.univ-lille.fr/5x7x25.html (lists <5x7x25:619>, no lower value)",
+    "https://fmm.univ-lille.fr/5x7x26.html (lists <5x7x26:643>; the Orly scheme at 637 beats it)",
+    "https://github.com/avivorly/matmul-explicit-schemes (parent r18/5x7x26-r637.json exists, CC BY 4.0, author Aviv Orly)",
+    "https://arxiv.org/pdf/2606.02480 (Perminov, Meta Flip Graph meets Serendipitous Product: formats with all dimensions <= 16, so 25 is out of scope)",
+    "https://arxiv.org/abs/2603.02398 (Perminov 2026 flip-graph framework)",
+    "https://arxiv.org/pdf/2510.19787.pdf (Kauers & Wood 2025, flip graphs with extension edges)",
+    "https://arxiv.org/pdf/2212.01175 (Kauers & Moosbauer, Flip Graphs for Matrix Multiplication)",
+    "https://www.alphaxiv.org/abs/2606.13408 (Chatain Lacelle catalog; abstract gives no 5x7x25 value)",
+    "https://github.com/solven-eu/matmulcatalog (cited by the README)"
+  ]
+}
